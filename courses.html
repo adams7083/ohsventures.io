@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Library — OHS Ventures</title>
+<meta name="description" content="Operator-built growth frameworks, currently in development. Join the list to get access as they launch.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .status-tag {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    border: 1px solid var(--rule);
+    padding: 3px 9px;
+    display: inline-block;
+  }
+  .course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+  }
+  .course-card {
+    background: var(--paper-raised);
+    border: 1px solid var(--rule);
+    padding: 28px;
+  }
+  .course-card .top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 18px;
+  }
+  .course-card h3 {
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 500;
+    margin: 14px 0 10px;
+  }
+  .course-card p { color: var(--ink-soft); font-size: 14.5px; }
+  @media (max-width: 860px) {
+    .course-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="14" cy="14" r="9.5" stroke="currentColor" stroke-width="1"/>
+        <text x="14" y="17.5" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8" fill="currentColor">OHS</text>
+      </svg>
+      OHS Ventures
+    </a>
+    <nav class="primary-nav">
+      <a href="index.html">Home</a>
+      <a href="approach.html">Approach</a>
+      <a href="courses.html" class="active">Course Library</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="nav-cta">Start the Conversation</a>
+  </div>
+</header>
+
+<section class="hero" style="padding-bottom:64px;">
+  <div class="wrap">
+    <div class="eyebrow">IN DEVELOPMENT</div>
+    <h1 style="font-size:clamp(32px,4.4vw,46px);">The Course Library — being built now.</h1>
+    <p class="lede">Operator-built frameworks from the same four disciplines OHS Ventures works on directly, packaged as self-paced courses. Nothing below is available yet — this is what's in development, and what it'll cover when it launches.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+
+    <div class="course-grid">
+
+      <div class="course-card">
+        <div class="top-row">
+          <span class="ref-code">REF. GTM–01</span>
+          <span class="status-tag">In Development</span>
+        </div>
+        <h3>Go-to-Market Fundamentals</h3>
+        <p>The framework for launching into a new market or segment — market sizing, ICP definition, channel strategy, and launch sequencing, adapted from real market-entry work.</p>
+      </div>
+
+      <div class="course-card">
+        <div class="top-row">
+          <span class="ref-code">REF. ACQ–02</span>
+          <span class="status-tag">In Development</span>
+        </div>
+        <h3>Acquisition &amp; Retention Playbook</h3>
+        <p>How to audit acquisition cost and retention economics, then rebuild the channel mix around what's actually working — the diagnostic approach used to evaluate growth spend at scale.</p>
+      </div>
+
+      <div class="course-card">
+        <div class="top-row">
+          <span class="ref-code">REF. PTN–03</span>
+          <span class="status-tag">In Development</span>
+        </div>
+        <h3>Partnership Architecture</h3>
+        <p>Identifying, structuring, and governing strategic partnerships that compound over time, rather than one-off deals — built from experience managing alliance and embedded-finance relationships.</p>
+      </div>
+
+      <div class="course-card">
+        <div class="top-row">
+          <span class="ref-code">REF. DGT–04</span>
+          <span class="status-tag">In Development</span>
+        </div>
+        <h3>Digital &amp; Product Transformation Roadmap</h3>
+        <p>A practical planning framework for modernizing operations and product process — maturity assessment, gap analysis, and a sequenced rollout plan.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="rule-top cta-band">
+  <div class="wrap">
+    <div class="eyebrow">EARLY ACCESS</div>
+    <h2 class="section-title">Get notified when it launches</h2>
+    <p>Courses will be gated — early access goes first to people on this list, before general availability. No spam, no drip sequence: just a note when each course is ready.</p>
+    <a href="mailto:hello@ohsventures.io?subject=Course%20Library%20Early%20Access" class="btn-primary" style="background:var(--ink); font-family:var(--font-mono);">Join the Early Access List →</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="logo">
+          <svg class="logo-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.4"/>
+            <circle cx="14" cy="14" r="9.5" stroke="currentColor" stroke-width="1"/>
+            <text x="14" y="17.5" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8" fill="currentColor">OHS</text>
+          </svg>
+          OHS Ventures
+        </a>
+        <p class="footer-desc">Retail-banking growth discipline, applied to growth-stage companies and SMBs.</p>
+      </div>
+      <div class="footer-links">
+        <a href="approach.html">Approach</a>
+        <a href="courses.html">Course Library</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 OHS Ventures. All rights reserved.</span>
+      <span><a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms of Service</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
