@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+dist/
+.env*
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.csv

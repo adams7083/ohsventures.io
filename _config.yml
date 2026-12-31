@@ -1,0 +1,6 @@
+# Keeps working files out of the published site.
+exclude:
+  - README.md
+  - CLAUDE.md
+  - scripts
+  - node_modules

@@ -1,0 +1,22 @@
+name: Site edit
+description: Ask for a change to the website
+title: "Edit: "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      placeholder: About
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: Paste the current wording and the new wording if you have both.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?

@@ -1,0 +1,37 @@
+name: Site checks
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  content:
+    name: Content and links
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node scripts/check-site.mjs .
+        env:
+          BLOCKED_TERMS: ${{ secrets.BLOCKED_TERMS }}
+
+  lighthouse:
+    name: Speed, accessibility and SEO
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: treosh/lighthouse-ci-action@v13
+        with:
+          configPath: .github/lighthouserc.json
+          uploadArtifacts: true
