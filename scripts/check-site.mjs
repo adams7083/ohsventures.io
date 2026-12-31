@@ -5,7 +5,7 @@ import { readdirSync, readFileSync, existsSync, statSync } from 'node:fs';
 import { join, relative, extname, dirname, resolve } from 'node:path';
 
 const root = resolve(process.argv[2] || '.');
-const SKIP = new Set(['.git', '.github', 'node_modules', 'scripts']);
+const SKIP = new Set(['.git', '.github', '.claude', 'node_modules', 'scripts']);
 const MAX_IMAGE_KB = 500;
 // Documents that are meant to be public. Everything else of these types is refused.
 const PUBLIC_DOCS = new Set([]);
